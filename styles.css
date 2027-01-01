@@ -1682,6 +1682,17 @@ table.data td strong {
   }
 }
 
+@media (min-width: 861px) {
+  .header-inner {
+    flex-wrap: wrap;
+  }
+
+  .site-nav {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
