@@ -92,7 +92,29 @@
       "@id": "https://yoonyggi-collab.github.io/#dealer",
       "name": "현대자동차 신풍역대리점",
       "alternateName": "현대자동차 신풍역 대리점",
-      "description": "현대자동차 공식대리점. 서울특별시 영등포구 신길로 59 샘탑빌딩 1층.",
+      "description": "현대자동차 공식대리점. 서울특별시 영등포구 신길로 59 샘탑빌딩 1층. 연중무휴 영업(평일 08:30~20:00, 토·일 09:00~18:00, 공휴일·명절 영업). 공휴일·명절 당직 일정과 세부 마감 시각은 방문 전 전화(02-831-0003) 확인 권장.",
+      "openingHours": ["Mo-Fr 08:30-20:00", "Sa-Su 09:00-18:00"],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:30",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday", "Sunday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "연중무휴 영업",
+          "value": "주말·공휴일·명절에도 영업. 공휴일·명절 당직 일정과 세부 마감 시각은 방문 전 전화 확인 권장."
+        }
+      ],
       "telephone": "+82-2-831-0003",
       "url": "https://yoonyggi-collab.github.io/guro.html",
       "parentOrganization": {
@@ -274,6 +296,14 @@
           <div class="fact">
             <dt>방문 안내</dt>
             <dd>방문 전 전화 예약 권장<small>전시차·시승 일정 확인</small></dd>
+          </div>
+          <div class="fact">
+            <dt>영업시간</dt>
+            <dd>연중무휴 영업<small>평일 08:30~20:00 · 토·일 09:00~18:00</small></dd>
+          </div>
+          <div class="fact">
+            <dt>공휴일·명절</dt>
+            <dd>연중무휴 영업<small>당직 일정·세부 마감 시각은 방문 전 전화 확인</small></dd>
           </div>
         </dl>
         <p class="table-note"><strong>안내</strong> — 전시 차종·재고·시승 운영은 수시로 변동됩니다. 방문 전 <a href="tel:01099372031">010-9937-2031</a>로 확인해 주세요.</p>
@@ -523,7 +553,7 @@
         <div class="cta-band" style="margin-top:28px">
           <div>
             <h2>구로에서도 전화·문자로 먼저 상담하세요</h2>
-            <p>현대자동차 신풍역대리점 · 서울특별시 영등포구 신길로 59 샘탑빌딩 1층 · 대리점 02-831-0003</p>
+            <p>현대자동차 신풍역대리점 · 서울특별시 영등포구 신길로 59 샘탑빌딩 1층 · 연중무휴 영업 · 대리점 02-831-0003</p>
           </div>
           <div class="cta-row">
             <a class="btn btn--primary" href="tel:01099372031">전화 010-9937-2031</a>
@@ -540,6 +570,7 @@
           <p class="footer-title">현대왕윤서준</p>
           <p class="footer-sub">현대자동차 신풍역대리점 카마스터 윤서준</p>
           <p class="footer-desc">서울특별시 영등포구 신길로 59 샘탑빌딩 1층 (우편번호 07424)</p>
+          <p class="footer-desc"><strong>연중무휴 영업</strong> · 평일 08:30~20:00 · 토·일 09:00~18:00 · 공휴일·명절 영업 (당직 일정·세부 마감 시각은 방문 전 전화 확인)</p>
           <p class="footer-contact"><a href="tel:01099372031">010-9937-2031</a> · <a href="tel:028310003">대리점 02-831-0003</a></p>
         </div>
         <nav class="footer-nav" aria-label="사이트 바로가기">
